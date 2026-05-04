@@ -1,0 +1,15 @@
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\bin\Debug\net9.0\FrameworksPrac3.exe
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\bin\Debug\net9.0\FrameworksPrac3.deps.json
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\bin\Debug\net9.0\FrameworksPrac3.runtimeconfig.json
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\bin\Debug\net9.0\FrameworksPrac3.dll
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\bin\Debug\net9.0\FrameworksPrac3.pdb
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.GeneratedMSBuildEditorConfig.editorconfig
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.AssemblyInfoInputs.cache
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.AssemblyInfo.cs
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.csproj.CoreCompileInputs.cache
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.sourcelink.json
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.dll
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\refint\FrameworksPrac3.dll
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.pdb
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\FrameworksPrac3.genruntimeconfig.cache
+D:\vscode_projects\FrameworksPrac3\FrameworksPrac3\obj\Debug\net9.0\ref\FrameworksPrac3.dll
